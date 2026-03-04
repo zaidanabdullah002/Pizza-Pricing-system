@@ -1,4 +1,4 @@
-package org.example.app
+package org.example.app.pizza
 
 class PlainPizza(private val cost: Int) : Pizza {
     override fun getCost(): Double {

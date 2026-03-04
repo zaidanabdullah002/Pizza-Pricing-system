@@ -1,4 +1,4 @@
-package org.example.app
+package org.example.app.pizza
 
 class PizzaRepo {
     val cntMap = HashMap<String, Int>()

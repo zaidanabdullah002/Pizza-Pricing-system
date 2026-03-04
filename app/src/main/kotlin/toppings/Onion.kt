@@ -1,6 +1,8 @@
-package org.example.app
+package org.example.app.Toppings
 
-class Onion(plainPizza: Pizza,val cnt:Int) : DecoratedPizza(plainPizza)
+import org.example.app.pizza.Pizza
+
+class Onion(plainPizza: Pizza, val cnt:Int) : DecoratedPizza(plainPizza)
 {
     override fun getCost(): Double {
         return decoratedPizza.getCost() + 30*cnt
